@@ -1,0 +1,6 @@
+
+{
+  "name": "NEIS School Meal Tracker",
+  "description": "A modern web application to search and view school meal menus across South Korea using the NEIS Open API.",
+  "requestFramePermissions": []
+}
